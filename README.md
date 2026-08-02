@@ -1,16 +1,80 @@
-# React + Vite
+# Redux Content Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Content Management System (CMS) built using React and Redux Toolkit for managing posts and demonstrating Redux state management concepts.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Dashboard
+- Posts Management
+- Add New Post
+- Analytics
+- CRUD Operations
+- Search Functionality
+- Redux Toolkit
+- Axios API Integration
+- Responsive Design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- Redux Toolkit
+- React Router DOM
+- Axios
+- React Icons
+- Recharts
+- CSS
+
+---
+
+## Redux Concepts
+
+- configureStore
+- createSlice
+- createAsyncThunk
+- createEntityAdapter
+- createSelector
+- React.memo
+- useMemo
+- useCallback
+
+---
+
+## Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/jazz1329/jaskiratsingh_2fs_24BDA70001.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the project
+
+```bash
+npm run dev
+```
+
+---
+
+## Author
+
+**Jaskirat Singh**
+
+B.E. CSE (Data Science)
+
+Chandigarh University
+
+---
+
+## License
+
+Educational Project
